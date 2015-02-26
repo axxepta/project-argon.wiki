@@ -1,9 +1,13 @@
 # Project Argon
 
+## Description
+> Lightweight CMS for Small Teams, Plug+Play
+
 ## Workshops
  * [Kick Off 2015-02-19](Kick-Off-2015-02-19)
 
 ## Feature Collection
+ * [Basic Features, a.k.a Minium Viable Product](Basic-Features)
  
 
 ## Timeline
