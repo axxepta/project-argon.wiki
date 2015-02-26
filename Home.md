@@ -1,7 +1,7 @@
 # Project Argon
 
 ## Workshops
- * Kick Off
+ * [Kick Off 2015-02-19](Kick-Off-2015-02-19)
 
 ## Feature Collection
  
