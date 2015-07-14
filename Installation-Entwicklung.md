@@ -14,3 +14,12 @@
 * Basex starten "bin/basexhttp.bat" -> muss unter "http://127.0.0.1:8984/rest" erreichbar sein (admin:admin)
 * "project-argon" als Projektordner in IntelliJ auswählen
  allaen Meldungen und Fehlern folgen ...
+
+c:\Program Files\Oxygen XML Editor 16\plugins\Argon>mklink /D libs d:\Projekte\axxepta\project-argon\build\libs\
+symbolische Verknüpfung erstellt für libs <<===>> d:\Projekte\axxepta\project-argon\build\libs\
+
+c:\Program Files\Oxygen XML Editor 16\plugins\Argon>mklink /D resources d:\Projekte\axxepta\project-argon\build\resources\
+symbolische Verknüpfung erstellt für resources <<===>> d:\Projekte\axxepta\project-argon\build\resources\
+
+c:\Program Files\Oxygen XML Editor 16\plugins\Argon>mklink plugin.xml d:\Projekte\axxepta\project-argon\plugin.xml
+symbolische Verknüpfung erstellt für plugin.xml <<===>> d:\Projekte\axxepta\project-argon\plugin.xml
