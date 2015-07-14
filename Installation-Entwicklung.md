@@ -1,17 +1,18 @@
 # Notwendige Programme
-* IntelliJ (Java IDE) https://www.jetbrains.com/idea/download/
-* Gradle (Build Tools) https://gradle.org/ Path aus bin-Dir setzen
+* IntelliJ Community Edition (Java IDE) https://www.jetbrains.com/idea/download/
+* Gradle (Build Tools) https://gradle.org/
 * BaseX (DB > v8.0) http://basex.org/
-* Oxygen Editor
+* Oxygen Editor 16.1
 * Oxygen SDK wird über Buildtool geholt
-* JDK
+* Java JDK verwenden ab 1.7
 
 ## Einstellungen
-* Git-Develop-Branch auschecken
-* Gradle Win-Path auf bin-Dir setzen
-* JAVA-HOME auf JDK installations setzen
-* "gradle build" im project-argon-Dir ausführen -> "project-argon\build\" wir erzeugt
-* Symlinks setzen
+* Git: "develop" Branch auschecken
+* Systemsteuerung (Path Variablen): 
+ * GRADLE_HOME auf bin Verzeichnis von Gradle setzen und in Path einfügen
+ * JAVA_HOME auf JDK installation setzen und in Path einfügen
+* Kommandozeile: "gradle build" im project-argon-Dir ausführen -> "project-argon\build\" wir erzeugt
+* Symlinks setzen, damit Plugin bei Oxygen geladen werden kann
  * c:\Program Files\Oxygen XML Editor 16\plugins\Argon>mklink /D libs d:\Projekte\axxepta\project-argon\build\libs\
 symbolische Verknüpfung erstellt für libs <<===>> d:\Projekte\axxepta\project-argon\build\libs\
 
