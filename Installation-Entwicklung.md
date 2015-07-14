@@ -27,3 +27,4 @@ symbolische Verknüpfung erstellt für plugin.xml <<===>> d:\Projekte\axxepta\pr
 * (Build Projekt ind IDE ausführen) ->  
 
 * Basex starten "bin/basexhttp.bat" -> muss unter "http://127.0.0.1:8984/rest" erreichbar sein (admin:admin)
+* Oxygen neu starten und Fenster/Ansicht zeigen/Basex bd connection auswählen
