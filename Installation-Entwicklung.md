@@ -12,17 +12,10 @@
  * GRADLE_HOME auf bin Verzeichnis von Gradle setzen und in Path einfügen
  * JAVA_HOME auf JDK installation setzen und in Path einfügen
 * Kommandozeile: "gradle build" im project-argon-Dir ausführen -> "project-argon\build\" wir erzeugt
-* Symlinks setzen, damit Plugin bei Oxygen geladen werden kann
- * c:\Program Files\Oxygen XML Editor 16\plugins\Argon>mklink /D libs d:\Projekte\axxepta\project-argon\build\libs\
-symbolische Verknüpfung erstellt für libs <<===>> d:\Projekte\axxepta\project-argon\build\libs\
-
- * c:\Program Files\Oxygen XML Editor 16\plugins\Argon>mklink /D resources d:\Projekte\axxepta\project-argon\build\resources\
-symbolische Verknüpfung erstellt für resources <<===>> d:\Projekte\axxepta\project-argon\build\resources\
-
- * c:\Program Files\Oxygen XML Editor 16\plugins\Argon>mklink plugin.xml d:\Projekte\axxepta\project-argon\plugin.xml
-symbolische Verknüpfung erstellt für plugin.xml <<===>> d:\Projekte\axxepta\project-argon\plugin.xml
-
-
+* Symlinks setzen, damit Plugin bei Oxygen geladen werden kann unter "Program Files\Oxygen XML Editor 17\plugins\Argon\"
+ * mklink /D libs d:\Projekte\axxepta\project-argon\build\libs\
+ * mklink /D resources d:\Projekte\axxepta\project-argon\build\resources\
+ * mklink plugin.xml d:\Projekte\axxepta\project-argon\plugin.xml
 * ("project-argon" als Projektordner in IntelliJ auswählen
  allen Meldungen und Fehlern folgen ...)
 * (Build Projekt ind IDE ausführen) ->  
