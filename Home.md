@@ -9,6 +9,7 @@
 * [Workshop 2015-04-02](Workshop-2015-04-02) 
 * [Workshop 2015-04-10](Workshop-2015-04-10) 
 * [Workshop 2015-05-08](Workshop-2015-05-08) 
+* [Telko 2015-07-16](Telko-2015-07-16)
 
 ## Feature Collection
  * [Basic Features, a.k.a Minium Viable Product](Basic-Features)
