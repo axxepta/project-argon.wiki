@@ -25,34 +25,40 @@ Doku
 
 POST-Request an BaseX schickt...
 
-´´´xml
+```xml
   <query xmlns="http://basex.org/rest">
     <text>1+2</text>
     <option name='runquery' value='false'/>
   </query>
-´´´
+```
 
 ...wird die Query nur geparst, aber nicht ausgeführt. Folgende Query
 liefert bsp.weise eine Fehlermeldung zurück...
 
+```xml
   <query xmlns="http://basex.org/rest">
     <text>1+</text>
     <option name='runquery' value='false'/>
   </query>
+```
 
 ...die anschließend geparst werden kann:
 
+```
   Stopped at ., 1/3:
   [XPST0003] Calculation is incomplete.
+```
 
 Sobald wir Abhängigkeiten zwischen den Dateien haben, sollten wir
 vermutlich noch den QUERYPATH richtig setzen:
 
+```xml
   <query xmlns="http://basex.org/rest">
     <text>1+</text>
     <option name='runquery' value='false'/>
     <option name='querypath' value='...........'/>
 </query>
+```
 
 Wenn man RESTXQ-Files editiert, ist das der RESTXQPATH-Pfad (s.
 list-restxq-entries.xq), gefolgt vom aktuellen (relativen) File-Pfad.
