@@ -7,7 +7,7 @@ All files that are opened write-enabled (checked out) in Oxygen are registered i
 File lock entries are stored in a `locks` element in this file.
 In the class `*customprotocol.CustomProtocolURLHandlerExtension`, there are defined three different protocols for the Argon plugin, for access of databases (`argon://`), and the special file system folders _repo_ (`argonrepo://`) and _restxq_ (`argonrestxq://`).  
 In accordance with the these protocols, files checked out from these sources are listed as elements of type
-`database`, `restxq`, or `repo` in the `locks` element, with the attribute `user` specifying which user checked out the file, and the text content of the element indicating the resource name under the specific source. An exemplary  `~usermanagement` file:
+`database`, `restxq`, or `repo` in the `locks` element, with the attribute `user` specifying which user checked out the file, and the text content of the element indicating the resource name under the specific source. Content of an exemplary  `~usermanagement` file:
 
 `<usermanagement>`  
 `  <locks>`  
